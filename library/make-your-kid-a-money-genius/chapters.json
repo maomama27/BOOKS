@@ -1,0 +1,198 @@
+[
+  {
+    "order": 1,
+    "title": "Section",
+    "doc": "xhtml/cover.html",
+    "chars": 39,
+    "images": 1
+  },
+  {
+    "order": 2,
+    "title": "Section",
+    "doc": "xhtml/praise.html",
+    "chars": 3259,
+    "images": 0
+  },
+  {
+    "order": 3,
+    "title": "Section",
+    "doc": "xhtml/ebookregfront.html",
+    "chars": 393,
+    "images": 0
+  },
+  {
+    "order": 4,
+    "title": "Section",
+    "doc": "xhtml/title.html",
+    "chars": 31,
+    "images": 1
+  },
+  {
+    "order": 5,
+    "title": "Contents",
+    "doc": "xhtml/cont.html",
+    "chars": 779,
+    "images": 0
+  },
+  {
+    "order": 6,
+    "title": "Section",
+    "doc": "xhtml/dedication.html",
+    "chars": 148,
+    "images": 0
+  },
+  {
+    "order": 7,
+    "title": "Introduction",
+    "doc": "xhtml/intro.html",
+    "chars": 7309,
+    "images": 1
+  },
+  {
+    "order": 8,
+    "title": "1",
+    "doc": "xhtml/ch01.html",
+    "chars": 22727,
+    "images": 0
+  },
+  {
+    "order": 9,
+    "title": "2",
+    "doc": "xhtml/ch02.html",
+    "chars": 51459,
+    "images": 0
+  },
+  {
+    "order": 10,
+    "title": "3",
+    "doc": "xhtml/ch03.html",
+    "chars": 50520,
+    "images": 1
+  },
+  {
+    "order": 11,
+    "title": "4",
+    "doc": "xhtml/ch04.html",
+    "chars": 65081,
+    "images": 7
+  },
+  {
+    "order": 12,
+    "title": "5",
+    "doc": "xhtml/ch05.html",
+    "chars": 52153,
+    "images": 0
+  },
+  {
+    "order": 13,
+    "title": "6",
+    "doc": "xhtml/ch06.html",
+    "chars": 33518,
+    "images": 11
+  },
+  {
+    "order": 14,
+    "title": "7",
+    "doc": "xhtml/ch07.html",
+    "chars": 45484,
+    "images": 0
+  },
+  {
+    "order": 15,
+    "title": "8",
+    "doc": "xhtml/ch08.html",
+    "chars": 40819,
+    "images": 0
+  },
+  {
+    "order": 16,
+    "title": "9",
+    "doc": "xhtml/ch09.html",
+    "chars": 53326,
+    "images": 0
+  },
+  {
+    "order": 17,
+    "title": "10",
+    "doc": "xhtml/ch10.html",
+    "chars": 24925,
+    "images": 0
+  },
+  {
+    "order": 18,
+    "title": "Special Acknowledgments",
+    "doc": "xhtml/special.html",
+    "chars": 2427,
+    "images": 0
+  },
+  {
+    "order": 19,
+    "title": "Acknowledgments",
+    "doc": "xhtml/ack.html",
+    "chars": 7463,
+    "images": 0
+  },
+  {
+    "order": 20,
+    "title": "Section",
+    "doc": "xhtml/buylinkpage0.xhtml",
+    "chars": 350,
+    "images": 2
+  },
+  {
+    "order": 21,
+    "title": "About the Author",
+    "doc": "xhtml/author.html",
+    "chars": 1591,
+    "images": 1
+  },
+  {
+    "order": 22,
+    "title": "Section",
+    "doc": "xhtml/also.html",
+    "chars": 91,
+    "images": 0
+  },
+  {
+    "order": 23,
+    "title": "Section",
+    "doc": "xhtml/backad.html",
+    "chars": 34,
+    "images": 1
+  },
+  {
+    "order": 24,
+    "title": "Section",
+    "doc": "xhtml/ebookregback.html",
+    "chars": 393,
+    "images": 0
+  },
+  {
+    "order": 25,
+    "title": "Books for Further Reading",
+    "doc": "xhtml/read.html",
+    "chars": 4316,
+    "images": 0
+  },
+  {
+    "order": 26,
+    "title": "Notes",
+    "doc": "xhtml/notes.html",
+    "chars": 55461,
+    "images": 0
+  },
+  {
+    "order": 27,
+    "title": "Index",
+    "doc": "xhtml/index.html",
+    "chars": 49043,
+    "images": 0
+  },
+  {
+    "order": 28,
+    "title": "Section",
+    "doc": "xhtml/copy.html",
+    "chars": 2087,
+    "images": 1
+  }
+]
