@@ -21,6 +21,13 @@ BOOKS/
     └── 延伸洞察.md
 ```
 
+## 在线阅读（网页）
+
+- 在线（GitHub Pages 开启后）：`https://maomama27.github.io/BOOKS/`
+- 本地预览：在本目录运行 `python -m http.server 8000`，然后打开 `http://localhost:8000/`
+
+> 首次使用需在 GitHub 仓库 `Settings -> Pages` 将 Source 设为 `Deploy from a branch`，Branch 选 `main` / `(root)`。
+
 ## 说明
 
 - `library/`（EPUB 转换中间产物）与本地工具仅保留在本机，不上传。
